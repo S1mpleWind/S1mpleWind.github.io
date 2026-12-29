@@ -3,45 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="S1mpleWind 的个人主页。软件工程、操作系统与 LLM 推理，以及学习与生活的记录。">
   <meta name="color-scheme" content="light dark">
-  <title>S1mpleWind · 个人主页</title>
+  <title>S1mpleWind</title>
   <style>
-    :root { color-scheme: light; --bg: #f6f8fc; --text: #19283c; --muted: #53647b; --accent: #244dd5; --line: #d5deeb; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.8 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
-    main { width: min(100% - 3rem, 46rem); margin: auto; padding: clamp(4rem, 15vh, 10rem) 0 3rem; }
-    .label { color: var(--accent); font-size: .875rem; letter-spacing: .12em; }
-    h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1.15; letter-spacing: -.05em; margin: 1.2rem 0 2rem; overflow-wrap: anywhere; }
-    p { max-width: 36rem; margin: 0 0 1rem; }
-    .intro { font-size: 1.25rem; }
-    .muted { color: var(--muted); }
-    nav { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2.5rem 0 3.5rem; }
-    a { color: var(--accent); text-underline-offset: .25em; }
-    nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .65rem 1.4rem; border: 1px solid var(--line); border-radius: .6rem; text-decoration: none; font-weight: 600; }
-    nav a.primary { color: white; background: var(--accent); border-color: var(--accent); }
-    nav a:hover { filter: brightness(.9); }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
-    footer { border-top: 1px solid var(--line); padding-top: 1.5rem; font-size: .875rem; color: var(--muted); }
-    @media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg: #111923; --text: #e5edf8; --muted: #a6b6cb; --accent: #93b2ff; --line: #344256; } nav a.primary { color: #111923; } }
-    @media (max-width: 420px) { main { width: calc(100% - 2.5rem); } nav a { flex: 1; } }
+    body {
+      max-width: 38rem;
+      margin: clamp(2rem, 8vh, 5rem) auto;
+      padding: 0 1.25rem;
+      font: 1.0625rem/1.85 Georgia, "Songti SC", SimSun, serif;
+      overflow-wrap: break-word;
+    }
+    h1 { font-size: 1.8rem; line-height: 1.3; margin: 0 0 .4rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-bottom: 2rem; }
+    a { color: #164c96; text-underline-offset: .18em; }
+    @media (prefers-color-scheme: dark) { a { color: #a4caff; } }
   </style>
 </head>
 <body>
   <main>
-    <div class="label">HELLO, I'M</div>
-    <h1>S1mpleWind.</h1>
-    <p class="intro">你好，欢迎来到我的个人主页。</p>
-    <p>我是上海交通大学软件工程专业的一名本科生，正在学习操作系统与 LLM 推理，平时使用 C++ 和 Python。</p>
-    <p class="muted">我把学习中的思考和生活中的见闻写在博客里。如果你也对这些话题感兴趣，欢迎来看看。</p>
-    <nav aria-label="个人链接">
-      <a class="primary" href="/astro-blog/">阅读博客</a>
+    <h1>S1mpleWind</h1>
+    <nav aria-label="常用链接">
+      <a href="/astro-blog/">博客</a>
       <a href="https://github.com/S1mpleWind">GitHub</a>
+      <a href="mailto:ivonjiao@gmail.com">邮箱</a>
     </nav>
-    <footer>
-      <p>博客已迁至 <a href="/astro-blog/">Astro Blog</a>，新的文章与更新都在那里。</p>
-      <span>© S1mpleWind · If you don't play, you won't learn.</span>
-    </footer>
+
+    <p>你好，我是 S1mpleWind，在上海交通大学读软件工程本科。</p>
+
+    <p>最近在学操作系统，也在看一些 AI Infra 相关的东西，主要是怎么让大模型推理跑得快一点。平时写 C++ 和 Python，Rust 还在学。</p>
+
+    <p>博客里大多是些学习笔记。前阵子本来想看看 FlashMLA 的实现，结果发现自己一直在用 FlashAttention，却没仔细想过它是怎么算的。于是先回去补了一篇 <a href="/astro-blog/blog/flash-attn/">FlashAttention</a>。博客里不少坑就是这么挖的（</p>
+
+    <p>平时也喜欢看现场，偶尔会记一下歌单，发几张返图。上次去看 <a href="/astro-blog/blog/pocket-people-shanghai/">Lawrence Trio</a>，把七点半开演看成了六点半，六点就到了，硬是等了一个半小时。好处是站在第一排看完了整场演出。</p>
+
+    <p>如果你是从旧博客找过来的，可以去<a href="/astro-blog/archives/">新博客的归档</a>里找文章。</p>
   </main>
 </body>
 </html>
